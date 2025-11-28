@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/weekly-task-planner/static/css/main.34be9529.css",
+    "main.js": "/weekly-task-planner/static/js/main.86b056da.js",
+    "static/js/453.34f3c161.chunk.js": "/weekly-task-planner/static/js/453.34f3c161.chunk.js",
+    "index.html": "/weekly-task-planner/index.html",
+    "main.34be9529.css.map": "/weekly-task-planner/static/css/main.34be9529.css.map",
+    "main.86b056da.js.map": "/weekly-task-planner/static/js/main.86b056da.js.map",
+    "453.34f3c161.chunk.js.map": "/weekly-task-planner/static/js/453.34f3c161.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.34be9529.css",
+    "static/js/main.86b056da.js"
+  ]
+}
